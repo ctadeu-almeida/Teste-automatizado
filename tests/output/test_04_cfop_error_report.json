@@ -1,0 +1,92 @@
+{
+  "metadata": {
+    "report_version": "1.0.0-mvp",
+    "generated_at": "2025-10-14T09:45:07.734566",
+    "validator": "NF-e Validator MVP - Setor Sucroalcooleiro"
+  },
+  "nfe_info": {
+    "chave_acesso": "26250423456789000190550010000004234567890126",
+    "numero": "456789",
+    "serie": "1",
+    "data_emissao": "2025-10-04T00:00:00",
+    "emitente": {
+      "cnpj": "12345678000190",
+      "razao_social": "USINA AÇÚCAR SP LTDA",
+      "uf": "SP"
+    },
+    "destinatario": {
+      "cnpj": "11122233000144",
+      "razao_social": "SUPERMERCADO NORDESTE LTDA",
+      "uf": "PE"
+    },
+    "totais": {
+      "valor_produtos": 375.0,
+      "valor_total_nota": 375.0,
+      "valor_pis": 6.19,
+      "valor_cofins": 28.5
+    },
+    "operacao": {
+      "cfop": "5101",
+      "natureza": "Venda de mercadoria",
+      "tipo": "INTERESTADUAL",
+      "uf_origem": "SP",
+      "uf_destino": "PE"
+    }
+  },
+  "validation_summary": {
+    "status": "PENDING",
+    "total_errors": 1,
+    "by_severity": {
+      "critical": 1,
+      "error": 0,
+      "warning": 0,
+      "info": 0
+    },
+    "financial_impact": {
+      "total": 0.0,
+      "currency": "BRL",
+      "description": "Economia potencial se erros forem corrigidos"
+    }
+  },
+  "errors": [
+    {
+      "code": "CFOP_003",
+      "field": "cfop",
+      "message": "Operação interestadual (SP→PE) com CFOP interno (5101)",
+      "severity": "CRITICAL",
+      "item_numero": 1,
+      "actual_value": "5101",
+      "expected_value": "6101 (interestadual)",
+      "suggestion": "Use CFOP 6101 para operação interestadual",
+      "legal_reference": "Tabela CFOP - Ajuste SINIEF 07/05",
+      "legal_article": null,
+      "financial_impact": 0,
+      "can_auto_correct": false,
+      "corrected_value": null
+    }
+  ],
+  "errors_by_type": {
+    "CFOP": 1
+  },
+  "items_analysis": [
+    {
+      "numero_item": 1,
+      "descricao": "Açúcar cristal tipo 1 - saco 50kg",
+      "ncm": "17019900",
+      "cfop": "5101",
+      "valor_total": 375.0,
+      "errors_count": 1,
+      "is_sugar": true
+    }
+  ],
+  "recommendations": [
+    "⚠️ Foram encontrados erros CRÍTICOS que podem resultar em autuação fiscal. Recomendamos ação imediata."
+  ],
+  "legal_references": [
+    {
+      "reference": "Tabela CFOP - Ajuste SINIEF 07/05",
+      "article": null,
+      "occurrences": 1
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "metadata": {
+    "report_version": "1.0.0-mvp",
+    "generated_at": "2025-10-14T09:45:07.656827",
+    "validator": "NF-e Validator MVP - Setor Sucroalcooleiro"
+  },
+  "nfe_info": {
+    "chave_acesso": "35250223456789000190550010000002234567890124",
+    "numero": "234567",
+    "serie": "1",
+    "data_emissao": "2025-10-02T00:00:00",
+    "emitente": {
+      "cnpj": "12345678000190",
+      "razao_social": "USINA AÇÚCAR SP LTDA",
+      "uf": "SP"
+    },
+    "destinatario": {
+      "cnpj": "98765432000110",
+      "razao_social": "DISTRIBUIDORA ALIMENTOS LTDA",
+      "uf": "SP"
+    },
+    "totais": {
+      "valor_produtos": 150.0,
+      "valor_total_nota": 150.0,
+      "valor_pis": 2.48,
+      "valor_cofins": 11.4
+    },
+    "operacao": {
+      "cfop": "5101",
+      "natureza": "Venda de mercadoria",
+      "tipo": "INTERNA",
+      "uf_origem": "SP",
+      "uf_destino": "SP"
+    }
+  },
+  "validation_summary": {
+    "status": "PENDING",
+    "total_errors": 1,
+    "by_severity": {
+      "critical": 0,
+      "error": 0,
+      "warning": 1,
+      "info": 0
+    },
+    "financial_impact": {
+      "total": 0.0,
+      "currency": "BRL",
+      "description": "Economia potencial se erros forem corrigidos"
+    }
+  },
+  "errors": [
+    {
+      "code": "NCM_003",
+      "field": "descricao",
+      "message": "Descrição \"Computador desktop Intel i7\" pode não corresponder ao NCM 17019900 (Outros açúcares de cana ou de beterraba e sacarose quimicamente pura, no estado sólido)",
+      "severity": "WARNING",
+      "item_numero": 1,
+      "actual_value": "Computador desktop Intel i7",
+      "expected_value": "Outros açúcares de cana ou de beterraba e sacarose quimicamente pura, no estado sólido",
+      "suggestion": "Descrição esperada para NCM 17019900: Outros açúcares de cana ou de beterraba e sacarose quimicamente pura, no estado sólido",
+      "legal_reference": "Tabela NCM/TIPI - Posição 1701",
+      "legal_article": null,
+      "financial_impact": 0,
+      "can_auto_correct": false,
+      "corrected_value": null
+    }
+  ],
+  "errors_by_type": {
+    "NCM": 1
+  },
+  "items_analysis": [
+    {
+      "numero_item": 1,
+      "descricao": "Computador desktop Intel i7",
+      "ncm": "17019900",
+      "cfop": "5101",
+      "valor_total": 150.0,
+      "errors_count": 1,
+      "is_sugar": true
+    }
+  ],
+  "recommendations": [
+    "📋 Encontrados erros de classificação NCM. Verifique a Tabela NCM/TIPI atualizada."
+  ],
+  "legal_references": [
+    {
+      "reference": "Tabela NCM/TIPI - Posição 1701",
+      "article": null,
+      "occurrences": 1
+    }
+  ]
+}
